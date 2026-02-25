@@ -1,0 +1,8 @@
+venv/
+results/
+logs/
+bert-twitter-sentiment/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
